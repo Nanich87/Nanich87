@@ -37,6 +37,7 @@ Most of my projects sit where software meets surveying: GNSS and RTK positioning
 
 | Project | Description |
 |---|---|
+| [SurfaceDesigner](https://github.com/Nanich87/SurfaceDesigner) | Creating and editing TIN surfaces and grading design (C#, .NET 9, WPF) |
 | [Map-Grid-Crosses-Generator](https://github.com/Nanich87/Map-Grid-Crosses-Generator) | Autodesk AutoCAD add-in for creating grid crosses in a drawing |
 | [BGS-2005-Map-Sheets-Generator](https://github.com/Nanich87/BGS-2005-Map-Sheets-Generator) | Map sheet generator for the Bulgarian BGS 2005 coordinate system |
 | [land-surveying-observations-generator](https://github.com/Nanich87/land-surveying-observations-generator) | Land surveying observations generator in plain JavaScript |
