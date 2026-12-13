@@ -16,8 +16,10 @@ Most of my projects sit where software meets surveying: GNSS and RTK positioning
 | [raspberry-pi-zero-base-station](https://github.com/Nanich87/raspberry-pi-zero-base-station) | One-button GNSS base station: logs raw u-blox ZED-F9P data to the microSD card with RTKLIB, 3D-printable enclosure |
 | [gnss-antenna-pcb](https://github.com/Nanich87/gnss-antenna-pcb) | Round PCB that fits a ZED-F9P, a Raspberry Pi Pico, HC-05 Bluetooth and a LiPo battery inside a GNSS antenna enclosure |
 | [u-blox-neo-m8n](https://github.com/Nanich87/u-blox-neo-m8n) | How to enable raw GNSS data in u-blox NEO-M8N receivers (firmware 2.01) |
+| [u-blox-neo-m8t](https://github.com/Nanich87/u-blox-neo-m8t) | u-blox NEO-M8T as an RTK base and rover with RTKLIB: settings, receiver commands and sample raw data |
 | [raspberry-zero-gnss-logger](https://github.com/Nanich87/raspberry-zero-gnss-logger) | GNSS logger and RTK rover on a Raspberry Pi Zero, with a web control panel, RTKLIB and NTRIP corrections |
 | [raspberry-pico-gnss-logger](https://github.com/Nanich87/raspberry-pico-gnss-logger) | Raw GNSS data logger with a Raspberry Pi Pico, a ZED-F9P and a microSD card, with photo marks from a drone camera (MicroPython) |
+| [esp32-cam-gnss-logger](https://github.com/Nanich87/esp32-cam-gnss-logger) | Tiny raw GNSS data logger: an ESP32-CAM writes ZED-F9P data to its microSD card slot, no other parts needed (Arduino) |
 | [ttgo-twatch-ublox-gps-bt](https://github.com/Nanich87/ttgo-twatch-ublox-gps-bt) | Custom firmware for TTGO T-Watch 2019 with a u-blox NEO-M8N GPS |
 
 ### Mobile apps
@@ -33,6 +35,7 @@ Most of my projects sit where software meets surveying: GNSS and RTK positioning
 | Project | Description |
 |---|---|
 | [SurfaceDesigner](https://github.com/Nanich87/SurfaceDesigner) | Creating and editing TIN surfaces and grading design (C#, .NET 9, WPF) |
+| [ngis](https://github.com/Nanich87/ngis) | Small web GIS for survey and design data organised by project: GeoJSON layers on a map, access rights, Bulgarian coordinate systems (Python, SQLite, OpenLayers) |
 | [Map-Grid-Crosses-Generator](https://github.com/Nanich87/Map-Grid-Crosses-Generator) | Autodesk AutoCAD add-in for creating grid crosses in a drawing |
 | [BGS-2005-Map-Sheets-Generator](https://github.com/Nanich87/BGS-2005-Map-Sheets-Generator) | Map sheet generator for the Bulgarian BGS 2005 coordinate system |
 | [land-surveying-observations-generator](https://github.com/Nanich87/land-surveying-observations-generator) | Land surveying observations generator in plain JavaScript |
