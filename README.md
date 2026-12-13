@@ -20,10 +20,10 @@ Most of my projects sit where software meets surveying: GNSS and RTK positioning
 | Project | Description |
 |---|---|
 | [rtk-lora](https://github.com/Nanich87/rtk-lora) | Centimetre-level RTK positioning with two cheap LilyGO T-Beam v1.1 boards: ESP32 firmware and an Android app |
-| [raspberry-pi-zero-base-station](https://github.com/Nanich87/raspberry-pi-zero-base-station) | u-blox ZED-F9P raw GNSS data logger based on Raspberry Pi Zero and RTKLIB |
-| [gnss-antenna-pcb](https://github.com/Nanich87/gnss-antenna-pcb) | Custom PCB for a GNSS receiver based on u-blox ZED-F9P and Raspberry Pi Pico |
+| [raspberry-pi-zero-base-station](https://github.com/Nanich87/raspberry-pi-zero-base-station) | One-button GNSS base station: logs raw u-blox ZED-F9P data to the microSD card with RTKLIB, 3D-printable enclosure |
+| [gnss-antenna-pcb](https://github.com/Nanich87/gnss-antenna-pcb) | Round PCB that fits a ZED-F9P, a Raspberry Pi Pico, HC-05 Bluetooth and a LiPo battery inside a GNSS antenna enclosure |
 | [u-blox-neo-m8n](https://github.com/Nanich87/u-blox-neo-m8n) | How to enable raw GNSS data in u-blox NEO-M8N receivers (firmware 2.01) |
-| [raspberry-zero-gnss-logger](https://github.com/Nanich87/raspberry-zero-gnss-logger) | GNSS data logger for Raspberry Pi Zero |
+| [raspberry-zero-gnss-logger](https://github.com/Nanich87/raspberry-zero-gnss-logger) | GNSS logger and RTK rover on a Raspberry Pi Zero, with a web control panel, RTKLIB and NTRIP corrections |
 | [ttgo-twatch-ublox-gps-bt](https://github.com/Nanich87/ttgo-twatch-ublox-gps-bt) | Custom firmware for TTGO T-Watch 2019 with a u-blox NEO-M8N GPS |
 
 ### Mobile apps
@@ -32,6 +32,7 @@ Most of my projects sit where software meets surveying: GNSS and RTK positioning
 |---|---|
 | [my-car](https://github.com/Nanich87/my-car) | Car costs, servicing and the expiry dates of the vignette, liability insurance and technical inspection (NativeScript) |
 | [my-expenses](https://github.com/Nanich87/my-expenses) | Household utility bills: water, electricity, heating and hot water (NativeScript) |
+| [sds011-bluetooth-app](https://github.com/Nanich87/sds011-bluetooth-app) | Air quality monitor: PM2.5, PM10, temperature and humidity over Bluetooth, with AQI (C#, .NET 10 for Android) |
 
 ### Surveying and GIS tools
 
@@ -43,3 +44,9 @@ Most of my projects sit where software meets surveying: GNSS and RTK positioning
 | [land-surveying-observations-generator](https://github.com/Nanich87/land-surveying-observations-generator) | Land surveying observations generator in plain JavaScript |
 | [csv-to-gpx-converter](https://github.com/Nanich87/csv-to-gpx-converter) | CSV to GPX converter in plain JavaScript |
 | [javascript-kml-generator](https://github.com/Nanich87/javascript-kml-generator) | KML generator in plain JavaScript |
+
+### DIY electronics
+
+| Project | Description |
+|---|---|
+| [diy-sds011-air-quality-station](https://github.com/Nanich87/diy-sds011-air-quality-station) | Home air quality station: PM2.5, PM10, temperature and humidity sent over Bluetooth to the Android app above (Arduino, 3D-printable enclosure) |
