@@ -1,0 +1,44 @@
+## Hi, I'm Nanko 👋
+
+.NET / Xamarin / MAUI (Android / iOS) developer, certified JavaScript developer and GIS consultant / land surveyor (full designer's license) from Sofia, Bulgaria.
+
+Most of my projects sit where software meets surveying: GNSS and RTK positioning with low-cost receivers, mobile apps, tools for surveying and GIS data, and DIY electronics.
+
+📝 Blog: [gnnmobile.eu](https://gnnmobile.eu/) (in Bulgarian)
+
+<img src="https://img.shields.io/badge/C%23-512bd4?logo=dotnet&logoColor=white" alt="C#" />
+<img src="https://img.shields.io/badge/.NET%20MAUI-512bd4?logo=dotnet&logoColor=white" alt=".NET MAUI" />
+<img src="https://img.shields.io/badge/JavaScript-f7df1e?logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Kotlin-7f52ff?logo=kotlin&logoColor=white" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/ESP32-e7352c?logo=espressif&logoColor=white" alt="ESP32" />
+<img src="https://img.shields.io/badge/Raspberry%20Pi-a22846?logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
+
+### GNSS and RTK
+
+| Project | Description |
+|---|---|
+| [rtk-lora](https://github.com/Nanich87/rtk-lora) | Centimetre-level RTK positioning with two cheap LilyGO T-Beam v1.1 boards: ESP32 firmware and an Android app |
+| [raspberry-pi-zero-base-station](https://github.com/Nanich87/raspberry-pi-zero-base-station) | u-blox ZED-F9P raw GNSS data logger based on Raspberry Pi Zero and RTKLIB |
+| [gnss-antenna-pcb](https://github.com/Nanich87/gnss-antenna-pcb) | Custom PCB for a GNSS receiver based on u-blox ZED-F9P and Raspberry Pi Pico |
+| [u-blox-neo-m8n](https://github.com/Nanich87/u-blox-neo-m8n) | How to enable raw GNSS data in u-blox NEO-M8N receivers (firmware 2.01) |
+| [raspberry-zero-gnss-logger](https://github.com/Nanich87/raspberry-zero-gnss-logger) | GNSS data logger for Raspberry Pi Zero |
+| [ttgo-twatch-ublox-gps-bt](https://github.com/Nanich87/ttgo-twatch-ublox-gps-bt) | Custom firmware for TTGO T-Watch 2019 with a u-blox NEO-M8N GPS |
+
+### Mobile apps
+
+| Project | Description |
+|---|---|
+| [my-car](https://github.com/Nanich87/my-car) | Car costs, servicing and the expiry dates of the vignette, liability insurance and technical inspection (NativeScript) |
+| [my-expenses](https://github.com/Nanich87/my-expenses) | Household utility bills: water, electricity, heating and hot water (NativeScript) |
+
+### Surveying and GIS tools
+
+| Project | Description |
+|---|---|
+| [Map-Grid-Crosses-Generator](https://github.com/Nanich87/Map-Grid-Crosses-Generator) | Autodesk AutoCAD add-in for creating grid crosses in a drawing |
+| [BGS-2005-Map-Sheets-Generator](https://github.com/Nanich87/BGS-2005-Map-Sheets-Generator) | Map sheet generator for the Bulgarian BGS 2005 coordinate system |
+| [land-surveying-observations-generator](https://github.com/Nanich87/land-surveying-observations-generator) | Land surveying observations generator in plain JavaScript |
+| [csv-to-gpx-converter](https://github.com/Nanich87/csv-to-gpx-converter) | CSV to GPX converter in plain JavaScript |
+| [javascript-kml-generator](https://github.com/Nanich87/javascript-kml-generator) | KML generator in plain JavaScript |
