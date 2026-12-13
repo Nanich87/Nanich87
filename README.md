@@ -17,6 +17,7 @@ Most of my projects sit where software meets surveying: GNSS and RTK positioning
 | [gnss-antenna-pcb](https://github.com/Nanich87/gnss-antenna-pcb) | Round PCB that fits a ZED-F9P, a Raspberry Pi Pico, HC-05 Bluetooth and a LiPo battery inside a GNSS antenna enclosure |
 | [u-blox-neo-m8n](https://github.com/Nanich87/u-blox-neo-m8n) | How to enable raw GNSS data in u-blox NEO-M8N receivers (firmware 2.01) |
 | [raspberry-zero-gnss-logger](https://github.com/Nanich87/raspberry-zero-gnss-logger) | GNSS logger and RTK rover on a Raspberry Pi Zero, with a web control panel, RTKLIB and NTRIP corrections |
+| [raspberry-pico-gnss-logger](https://github.com/Nanich87/raspberry-pico-gnss-logger) | Raw GNSS data logger with a Raspberry Pi Pico, a ZED-F9P and a microSD card, with photo marks from a drone camera (MicroPython) |
 | [ttgo-twatch-ublox-gps-bt](https://github.com/Nanich87/ttgo-twatch-ublox-gps-bt) | Custom firmware for TTGO T-Watch 2019 with a u-blox NEO-M8N GPS |
 
 ### Mobile apps
