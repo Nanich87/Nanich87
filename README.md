@@ -26,6 +26,8 @@ Most of my projects sit where software meets surveying: GNSS and RTK positioning
 
 | Project | Description |
 |---|---|
+| [geomap-android](https://github.com/Nanich87/geomap-android) | Android app for surveyors and GIS specialists: RTK GNSS over Bluetooth (u-blox, Unicore), NTRIP, CCS2005, site calibration, stakeout, WMS/WFS and offline maps (.NET MAUI, Mapsui) |
+| [dashcam-live](https://github.com/Nanich87/dashcam-live) | Live view and recording for UCarDVR USB dashcams on Android and Linux, without the vendor app; read-only, no network (Kotlin, Python) |
 | [my-car](https://github.com/Nanich87/my-car) | Car costs, servicing and the expiry dates of the vignette, liability insurance and technical inspection (NativeScript) |
 | [my-expenses](https://github.com/Nanich87/my-expenses) | Household utility bills: water, electricity, heating and hot water (NativeScript) |
 | [sds011-bluetooth-app](https://github.com/Nanich87/sds011-bluetooth-app) | Air quality monitor: PM2.5, PM10, temperature and humidity over Bluetooth, with AQI (C#, .NET 10 for Android) |
@@ -47,3 +49,5 @@ Most of my projects sit where software meets surveying: GNSS and RTK positioning
 | Project | Description |
 |---|---|
 | [diy-sds011-air-quality-station](https://github.com/Nanich87/diy-sds011-air-quality-station) | Home air quality station: PM2.5, PM10, temperature and humidity sent over Bluetooth to the Android app above (Arduino, 3D-printable enclosure) |
+| [ttgo-twatch-2021](https://github.com/Nanich87/ttgo-twatch-2021) | Firmware for the LilyGO T-Watch 2021: watch faces, step counter, stopwatch, timer, alarm and compass (ESP32, PlatformIO) |
+| [pi-omx-player](https://github.com/Nanich87/pi-omx-player) | Web remote for playing videos on a TV through a Raspberry Pi and OMXPlayer, from a phone browser (Python, Flask) |
