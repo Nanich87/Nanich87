@@ -4,6 +4,8 @@
 
 Most of my projects sit where software meets surveying: GNSS and RTK positioning with low-cost receivers, mobile apps, tools for surveying and GIS data, and DIY electronics.
 
+📱 Apps and downloads: [nanich87.github.io](https://nanich87.github.io/en/) ([на български](https://nanich87.github.io/))
+
 📝 Blog: [gnnmobile.eu](https://gnnmobile.eu/) (in Bulgarian)
 
 <p><img src="https://img.shields.io/badge/C%23-512bd4?logo=dotnet&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/.NET%20MAUI-512bd4?logo=dotnet&logoColor=white" alt=".NET MAUI" /> <img src="https://img.shields.io/badge/JavaScript-f7df1e?logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Kotlin-7f52ff?logo=kotlin&logoColor=white" alt="Kotlin" /> <img src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/ESP32-e7352c?logo=espressif&logoColor=white" alt="ESP32" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-a22846?logo=raspberrypi&logoColor=white" alt="Raspberry Pi" /></p>
